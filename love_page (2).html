@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Moto ❤️😘</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff758c, #ffb199);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+        }
+
+        h1 {
+            color: #ff4b5c;
+        }
+
+        p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        .caption {
+            font-size: 20px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .yes {
+            background-color: #ff4b5c;
+            color: white;
+        }
+
+        .yes:hover {
+            background-color: #ff1e3c;
+            transform: scale(1.05);
+        }
+
+        .no {
+            background-color: #333;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Oye Moto 😘💋❤️</h1>
+
+    <p>
+        Oye moto tu mera bacha hai muje boht boht ziaadaa pasand hai 😘💋😘💋
+    </p>
+
+    <div class="caption">
+        tuje b mein pasand hun? 😘💋
+    </div>
+
+    <div class="buttons">
+        <button class="yes" onclick="goToLovePage()">
+            han ji bilkul motay pagal tu pasand hai 😘💋❤️
+        </button>
+
+        <button class="no" onmouseover="moveButton(this)">
+            ni pasand dafa ho jaaaaaa 😜💋
+        </button>
+    </div>
+</div>
+
+<script>
+    function moveButton(button) {
+        const container = document.querySelector('.container');
+        const maxX = container.clientWidth - button.offsetWidth;
+        const maxY = container.clientHeight - button.offsetHeight;
+
+        const randomX = Math.random() * maxX;
+        const randomY = Math.random() * maxY;
+
+        button.style.position = 'absolute';
+        button.style.left = randomX + 'px';
+        button.style.top = randomY + 'px';
+    }
+
+    function goToLovePage() {
+        document.body.innerHTML = `
+            <div style="
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background: linear-gradient(135deg, #ff758c, #ffb199);
+                font-family: Arial, sans-serif;
+                text-align: center;
+                color: white;
+                padding: 20px;
+            ">
+                <div>
+                    <h1>Oye Mere Bachy 😘💋❤️</h1>
+                    <p style="font-size:22px;">
+                        oye mere bachy ashquiiii boht huiiii chal ab uthhh or kaaam pe jaaaa 😘💋❤️😘💋
+                    </p>
+                </div>
+            </div>
+        `;
+    }
+</script>
+
+</body>
+</html>
